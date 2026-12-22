@@ -1,0 +1,88 @@
+# ============================================================
+#  NReg – конфигурация
+# ============================================================
+
+# Префикс всех сообщений плагина в чате.
+# Можно менять на любой — цвета через символ &.
+prefix: "&6[NReg] &r"
+
+auth-timeout: 60
+
+restrictions:
+  movement: true
+  commands: true
+  chat: true
+  inventory: true
+  block-interact: true
+  block-break: true
+  block-place: true
+
+protection:
+  mobs-ignore: true
+  damage:
+    fall: true
+    drowning: true
+    fire: true
+    fire_tick: true
+    lava: true
+    poison: true
+    wither: true
+    magic: true
+    void: true
+    contact: true
+    starvation: true
+    suffocation: true
+    projectile: true
+    entity_attack: true
+    entity_explosion: true
+    block_explosion: true
+    lightning: true
+    freezing: true
+    falling_block: true
+    custom: true
+    dragon_breath: true
+    hot_floor: true
+    cramming: true
+    dryout: true
+    sonic_boom: true
+    world_border: true
+    kill: true
+    thorns: true
+    fly_into_wall: true
+
+# ============================================================
+#  Bypass-список (вход без пароля по нику/UUID)
+# ============================================================
+bypass-auth: []
+
+# ============================================================
+#  Session по IP
+# ============================================================
+session:
+  enabled: true
+  duration-hours: 24
+  refresh-on-join: true
+
+# ============================================================
+#  Reconnect Grace Period (премиум-функция)
+# ============================================================
+reconnect-grace:
+  enabled: true
+  seconds: 30
+  require-same-ip: true
+  notify: true
+
+# ============================================================
+#  Premium (авто-вход лицензионных через UUID v4)
+# ============================================================
+premium-auto-login: true
+premium-api-timeout: 5000
+premium-cache: true
+# ============================================================
+#  Автовход из лаунчера
+# ============================================================
+# Пропуск выдаёт NingSite при запуске игры из лаунчера:
+# ник + IP, 3 минуты, одноразовый. Пароль в игру не передаётся.
+launcher-autologin:
+  enabled: true
+

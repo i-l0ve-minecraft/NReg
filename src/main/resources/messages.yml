@@ -1,0 +1,90 @@
+# ============================================================
+#  NReg – сообщения
+#  Префикс сообщений находится в config.yml → prefix
+# ============================================================
+
+no-permission: "&cУ вас нет прав."
+player-only: "&cКоманда только для игроков."
+unknown-command: "&cНеизвестная подкоманда."
+admin-only: "&cКоманда только для администраторов."
+
+register-prompt: "&eВы не зарегистрированы! Используйте &f/register <пароль> <пароль>"
+register-success: "&aВы успешно зарегистрированы!"
+register-already: "&cВы уже зарегистрированы."
+register-password-mismatch: "&cПароли не совпадают."
+register-password-too-short: "&cПароль слишком короткий (минимум 4 символа)."
+register-error: "&cОшибка регистрации."
+
+login-prompt: "&eВы не вошли! Используйте &f/login <пароль>"
+login-success: "&aВы успешно вошли!"
+login-wrong-password: "&cВход не удался. Неверный пароль."
+login-already: "&cВы уже вошли."
+
+changepassword-usage: "&cИспользование: /nr cp <текущий> <новый>"
+changepassword-wrong-current: "&cТекущий пароль неверен."
+changepassword-success: "&aПароль успешно изменён!"
+
+timeout-kick: "&cВремя на регистрацию/вход истекло."
+
+reload-success: "&aКонфигурация перезагружена."
+
+must-auth: "&cВы должны войти или зарегистрироваться!"
+must-login-first: "&cСначала войдите!"
+
+# --- Авто-вход ---
+bypass-login-success: "&aВы автоматически вошли (доверенный игрок)."
+session-login-success: "&aВы автоматически вошли (сессия по IP)."
+premium-auto-login-success: "&aВы автоматически вошли как лицензионный игрок!"
+grace-login-success: "&aВы автоматически вошли (переподключение)."
+
+# --- Премиум-функции ---
+premium-no-access: "&cУ вас нет доступа к этой функции."
+premium-usage: "&cИспользование: /nr <функция> <enable|disable>"
+premium-status-on: "&eФункция &f{feature} &eсейчас: &aвключена"
+premium-status-off: "&eФункция &f{feature} &eсейчас: &cвыключена"
+premium-enabled: "&aФункция &f{feature} &aвключена."
+premium-disabled: "&cФункция &f{feature} &cвыключена."
+
+# --- /nr session ---
+session-status-header: "&6Session по IP:"
+session-status-global: " &7- Глобально: {state}"
+session-status-time: " &7- Время: &f{hours} &7ч."
+session-status-refresh: " &7- Продление при входе: {state}"
+session-toggled-on: "&aSession по IP &aвключена глобально."
+session-toggled-off: "&cSession по IP &cвыключена глобально."
+session-time-set: "&aВремя сессии: &f{hours} &aч."
+session-usage: "&cИспользование: /nr session [on|off|time <hours>]"
+
+# --- /nr grace ---
+grace-status-header: "&6Reconnect Grace:"
+grace-status-global: " &7- Глобально: {state}"
+grace-status-time: " &7- Время: &f{seconds} &7сек."
+grace-toggled-on: "&aReconnect Grace &aвключён глобально."
+grace-toggled-off: "&cReconnect Grace &cвыключен глобально."
+grace-time-set: "&aВремя Reconnect Grace: &f{seconds} &aсек."
+grace-usage: "&cИспользование: /nr grace [on|off|time <сек>|enable|disable|access <ник> <on|off>]"
+grace-access-granted: "&aДоступ к grace выдан: &f{player}"
+grace-access-revoked: "&cДоступ к grace забран: &f{player}"
+grace-access-usage: "&cИспользование: /nr grace access <ник> <on|off>"
+
+# --- Whitelist ---
+whitelist-kick: "&cВас нет в белом списке сервера."
+whitelist-status-header: "&6Whitelist:"
+whitelist-status-global: " &7- Глобально: {state}"
+whitelist-status-count: " &7- Игроков в списке: &f{count}"
+whitelist-toggled-on: "&aWhitelist &aвключён. Теперь пускаем только по списку."
+whitelist-toggled-off: "&cWhitelist &cвыключен."
+whitelist-added: "&aДобавлен в whitelist: &f{player}"
+whitelist-removed: "&aУдалён из whitelist: &f{player}"
+whitelist-already: "&cУже в whitelist: &f{player}"
+whitelist-not-found: "&cНе найден в whitelist: &f{player}"
+whitelist-list-header: "&6Whitelist &7({count}):"
+whitelist-list-entry: " &7- &f{player}"
+whitelist-empty: "&eWhitelist пуст."
+whitelist-usage: "&cИспользование: /nr whitelist [on|off|add|remove|list] [ник]"
+
+state-on: "&aвключено"
+state-off: "&cвыключено"
+launcher-login-success: "&aВход через лаунчер выполнен!"
+
+

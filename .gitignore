@@ -1,0 +1,16 @@
+# Maven (Paper plugin)
+target/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Gradle (NeoForge mod)
+mod/.gradle/
+mod/build/
+mod/run/
+
+# OS / misc
+.DS_Store
+Thumbs.db
+*.log

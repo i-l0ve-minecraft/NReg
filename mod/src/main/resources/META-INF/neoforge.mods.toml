@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+issueTrackerURL="https://github.com/i-l0ve-minecraft/NReg/issues"
+
+[[mods]]
+modId="nreg"
+version="${version}"
+displayName="NReg"
+authors="il0veminecraft"
+description='''Server-side registration and login system for NeoForge servers: /register, /login, password hashing, IP sessions, reconnect grace, whitelist and premium auto-login.'''
+
+[[dependencies.nreg]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1.0,)"
+    ordering="NONE"
+    side="SERVER"
+
+[[dependencies.nreg]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1]"
+    ordering="NONE"
+    side="SERVER"

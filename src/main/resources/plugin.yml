@@ -1,0 +1,26 @@
+name: NReg
+version: 2.3.0
+main: org.il0veminecraft.nReg.NReg
+api-version: '1.21'
+softdepend: [NingSite]
+author: il0veminecraft
+description: Простая система регистрации и входа.
+
+commands:
+  nr:
+    description: Основная команда NReg
+    usage: /nr <help|reload|cp|bypass|session|grace>
+    aliases: [nreg]
+  login:
+    description: Вход в аккаунт
+    usage: /login <пароль>
+    aliases: [l, log]
+  register:
+    description: Регистрация
+    usage: /register <пароль> <подтверждение>
+    aliases: [r, reg]
+
+permissions:
+  nreg.admin:
+    description: Доступ к админ-командам NReg
+    default: op
