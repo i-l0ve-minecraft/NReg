@@ -259,6 +259,8 @@ public class CommandHandler {
                 + " &7(" + auth.getGraceSeconds() + " сек.)"));
         sender.sendSystemMessage(NReg.color("&7Whitelist: &f" + (wl.isEnabled() ? "вкл" : "выкл")
                 + " &7(" + wl.size() + " игроков)"));
+        sender.sendSystemMessage(NReg.color("&7NingSite: &f"
+                + (SiteBridge.isAvailable() ? "&aподключён" : "&7не установлен")));
         ServerPlayer p = player(sender);
         if (p != null) {
             sender.sendSystemMessage(NReg.color("&7Ваш статус: &f"

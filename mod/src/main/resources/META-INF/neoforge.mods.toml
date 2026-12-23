@@ -23,3 +23,10 @@ description='''Server-side registration and login system for NeoForge servers: /
     versionRange="[1.21.1]"
     ordering="NONE"
     side="SERVER"
+
+[[dependencies.nreg]]
+    modId="ningsite"
+    type="optional"
+    versionRange="[8.0.0,)"
+    ordering="NONE"
+    side="SERVER"

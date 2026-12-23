@@ -29,6 +29,12 @@ import java.nio.file.StandardCopyOption;
 public final class NReg {
 
     public static final String MODID = "nreg";
+    /**
+     * Папка конфигурации: {@code config/NReg}. Совпадает с путём, который NingSite
+     * по умолчанию читает для входа/регистрации ({@code auth.file: "NReg/AuthData.yml"}
+     * относительно папки config), и с именем папки старого Paper-плагина.
+     */
+    public static final String DATA_FOLDER = "NReg";
     public static final Logger LOGGER = LoggerFactory.getLogger("NReg");
 
     private static NReg instance;
@@ -58,7 +64,7 @@ public final class NReg {
 
     private void onServerAboutToStart(ServerAboutToStartEvent event) {
         this.server = event.getServer();
-        this.dataFolder = FMLPaths.CONFIGDIR.get().resolve(MODID);
+        this.dataFolder = resolveDataFolder();
         try {
             Files.createDirectories(dataFolder);
         } catch (IOException e) {
@@ -97,6 +103,28 @@ public final class NReg {
         // Команды регистрируются в onRegisterCommands (RegisterCommandsEvent).
 
         log("&a✔ &fNReg &aуспешно загружен!");
+    }
+
+    /**
+     * Папка данных мода — {@code config/NReg}.
+     * Если рядом осталась папка {@code config/nreg} от NReg 1.0.x (на Linux это разные
+     * каталоги), переносим её содержимое в {@code config/NReg}, чтобы интеграция с NingSite
+     * продолжила работать без ручного переноса AuthData.yml.
+     */
+    private Path resolveDataFolder() {
+        Path base = FMLPaths.CONFIGDIR.get();
+        Path dir = base.resolve(DATA_FOLDER);
+        Path legacy = base.resolve(MODID);
+        try {
+            if (!Files.exists(dir) && Files.exists(legacy)) {
+                Files.move(legacy, dir);
+                LOGGER.info("Папка конфигурации перенесена: {} -> {}", legacy.getFileName(), dir.getFileName());
+            }
+        } catch (IOException e) {
+            LOGGER.warn("Не удалось перенести {} в {}: {}", legacy, dir, e.getMessage());
+            if (Files.exists(legacy) && !Files.exists(dir)) dir = legacy;
+        }
+        return dir;
     }
 
     private void onServerStopping(ServerStoppingEvent event) {
